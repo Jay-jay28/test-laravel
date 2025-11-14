@@ -33,7 +33,7 @@
 
             <div class="d-flex justify-content-between align-items-center">
               <button type="submit" class="btn btn-primary">Login</button>
-              <a href="{{ url('/') }}" class="btn btn-link">Kembali</a>
+              <a href="{{ url('/') }}" class="btn btn-link">back</a>
             </div>
           </form>
         </div>
