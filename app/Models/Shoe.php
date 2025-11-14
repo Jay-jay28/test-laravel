@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Shoe extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'name',
+        'sku',
+        'brand',
+        'size',
+        'price',
+        'stock',
+        'description',
+        'image',
+    ];
+
+    public function orderItems()
+    {
+        return $this->hasMany(OrderItem::class);
+    }
+}
